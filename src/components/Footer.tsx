@@ -58,8 +58,9 @@ const Footer = () => {
           </div>
 
           {/* Copyright */}
-          <p className="text-secondary-foreground/60 text-sm">
-            © 2025 ARKI Design Studio. All Rights Reserved.
+          <p className="text-secondary-foreground/60 text-sm text-center">
+            © 2025 ARKI Design Studio. All Rights Reserved.{" "}
+            <span className="whitespace-nowrap">Website by <a href="https://theprovidersystem.com/" className="hover:underline">The Provider System</a></span>
           </p>
         </div>
       </div>
